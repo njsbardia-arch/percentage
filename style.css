@@ -1,0 +1,205 @@
+body {
+    background:
+        radial-gradient(ellipse at top left, #060d18 0%, transparent 45%),
+        radial-gradient(ellipse at bottom right, #080d13 0%, transparent 45%),
+        linear-gradient(135deg, #0c162c, #040508, #040f27);
+
+    background-attachment: fixed;
+    color: #e8edf7;
+}
+h1 {
+    color: rgb(255, 255, 255);
+    text-align: center;
+    text-shadow: 0 0 18px rgba(241, 183, 149, 0.411);
+    font-size: 45px;
+}
+h2 {
+    color: rgb(255, 255, 255);
+    text-align: left;
+    text-shadow: 0 0 18px rgba(241, 183, 149, 0.411);
+    font-size: 20px;
+}
+h3 {
+    color: rgba(18, 224, 63, 0.877);
+    text-align: left;
+    text-shadow: 0 0 13px rgba(18, 224, 63, 0.877);
+    font-size: 20px;
+}
+p {
+    color: white;
+    position: absolute;
+    left: 38px;
+    top: 145px;
+    font-size: 22px;
+}
+input[type="number"] {
+    width: 600px;
+    height: 45px;
+
+    background-color: #263750;
+    color: rgb(161, 161, 161);
+
+    border: 2px solid #73c77e;
+    border-radius: 10px;
+
+    font-size: 16px;
+    padding: 8px;
+
+    outline: none;
+    box-sizing: border-box;
+}
+h4 {
+    color: rgb(255, 255, 255);
+    position: absolute;
+    top: 860px;
+    left: 25px;
+}
+.box {
+    background: linear-gradient(145deg, #0e2241);
+    border: 1px solid #ffffff;
+    box-shadow:
+        8px 8px 20px rgba(0, 0, 0, 0.45),
+        inset 1px 1px 2px rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    border: 1px solid #0e1436;
+    padding: 50px;
+    width: 830px;
+    position: absolute;
+    top: 220px;
+    left: 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.2s;
+}
+.box1 {
+    background: linear-gradient(145deg, #0e2241);
+    border: 1px solid #ffffff;
+    box-shadow:
+        8px 8px 20px rgba(0, 0, 0, 0.45),
+        inset 1px 1px 2px rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    border: 1px solid #0e1436;
+    padding: 50px;
+    width: 830px;
+    position: absolute;
+    top: 220px;
+    right: 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.2s;
+}
+.box2 {
+    background: linear-gradient(145deg, #0e2241);
+    border: 1px solid #ffffff;
+    box-shadow:
+        8px 8px 20px rgba(0, 0, 0, 0.45),
+        inset 1px 1px 2px rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    border: 1px solid #0e1436;
+    padding: 50px;
+    width: 830px;
+    position: absolute;
+    top: 450px;
+    right: 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.2s;
+}
+.box3 {
+    background: linear-gradient(145deg, #0e2241);
+    border: 1px solid #ffffff;
+    box-shadow:
+        8px 8px 20px rgba(0, 0, 0, 0.45),
+        inset 1px 1px 2px rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    border: 1px solid #0e1436;
+    padding: 50px;
+    width: 830px;
+    position: absolute;
+    top: 450px;
+    left: 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.2s;
+}
+.box-sabt {
+    background: linear-gradient(145deg, #28b634, #067719);
+    border: 1px solid #ffffff;
+    box-shadow:
+        8px 8px 20px rgba(0, 0, 0, 0.45),
+        inset 1px 1px 2px rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    border: 1px solid #0e1436;
+    padding: 15px;
+    width: 1000px;
+    position: absolute;
+    top: 700px;
+    left: 450px;
+    border-radius: 15px;
+    text-align: center;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.2s;
+}
+.box-sabt:hover {
+    background: linear-gradient(145deg, #045c04, #127923);
+    color: rgb(240, 240, 240);
+    transform: scale(1.05);
+}
+.info {
+    background: linear-gradient(145deg, #515672, #3d3f41);
+    border: 1px solid #777474;
+    box-shadow:
+        8px 8px 20px rgba(0, 0, 0, 0.45),
+        inset 1px 1px 2px rgba(255, 255, 255, 0.06);
+    display: none;
+    position: absolute;
+    top: 740px;
+    left: 270px;
+    margin: 30px auto;
+    padding: 25px;
+    width: 70%;
+    height: 60px;
+    background-color: rgb(126, 143, 150);
+    border: 2px solid rgba(230, 108, 9, 0.582);
+    border-radius: 15px;
+    text-align: center;
+}
+.info p {
+    color: white;
+    top: 0px;
+    left: 600px;
+}
+.info h1 {
+    color: rgb(231, 231, 231);
+    top: 15px;
+    left: 700px;
+}
+.qube {
+    background: linear-gradient(145deg, #4fe970, #4dac62);
+    border: 1px solid #777474;
+    box-shadow:
+        8px 8px 20px rgba(0, 0, 0, 0.45),
+        inset 1px 1px 2px rgba(255, 255, 255, 0.06);
+    color: rgb(0, 0, 0);
+    border: 2px solid rgb(0, 0, 0);
+    padding: 20px;
+    width: 100px;
+    position: absolute;
+    top: 20px;
+    right: 10px;
+    text-align: center;
+    border-radius: 60px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.qube:hover {
+    background: linear-gradient(145deg, #c7b067, #ffb18d);
+    color: rgb(0, 0, 0);
+    transform: translateX(-15px);
+}

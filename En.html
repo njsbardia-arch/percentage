@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>ONLINE PERCENTAGE</title>
+</head>
+<body>
+    <h1>🔸Test percentage🔸</h1>
+    <p>📌YOUR TEST DETAILS</p>
+    <h4>IRAN FZ CODE®️</h4>
+    <div class="box">
+        <h2>📄Total questions</h2>
+        <input type="number" id="total" placeholder="Total questions">
+    </div>
+    <div class="box1">
+        <h2>✅Correct answers</h2>
+        <input type="number" id="correct" placeholder="Correct answers">
+    </div>
+    <div class="box2">
+        <h2>💡QUICK TIP</h2>
+        <h3>Correct + wrong answers must not exceed total questions!</h3>
+    </div>
+    <div class="box3">
+        <h2>❌Wrong answers</h2>
+        <input type="number" id="wrong" placeholder="Wrong answers">
+    </div>
+    <div class="box-sabt" onclick="calculateScore()">
+        🧮CALCULATE SCORE
+    </div>
+    <div id="hesab" class="info">
+        <p>📉YOUR RESULT</p>
+        <h1 id="result">0%</h1>
+        <p id="details"></p>
+    </div>
+    <div class="qube" onclick="openLanguage()">
+        Language(فارسی)
+    </div>
+    <script>
+        function showInfo(id) {
+
+            let selected = document.getElementById(id);
+
+            let isOpen = selected.style.display === "block";
+
+            let sections = document.querySelectorAll(".info");
+
+            sections.forEach(section => {
+                section.style.display = "none";
+            });
+
+            if (!isOpen) {
+                selected.style.display = "block";
+            }
+
+        }
+        function calculateScore() {
+
+            let totalInput = document.getElementById("total");
+            let correctInput = document.getElementById("correct");
+            let wrongInput = document.getElementById("wrong");
+
+            let total = Number(totalInput.value);
+            let correct = Number(correctInput.value);
+            let wrong = Number(wrongInput.value);
+
+            console.log(total, correct, wrong);
+
+            if (totalInput.value === "" ||
+                correctInput.value === "" ||
+                wrongInput.value === "") {
+
+                alert("Please fill all fields!");
+                return;
+            }
+            if (correct + wrong > total) {
+                alert("🔸The sum of correct and wrong answers cannot be greater than total questions!❌");
+                return;
+            }
+            let score = ((3 * correct) - wrong) / (3 * total) * 100;
+
+            document.getElementById("result").innerText =
+                score.toFixed(2) + "%";
+
+            document.getElementById("hesab").style.display = "block";
+        }
+        function openLanguage() {
+            window.location.href = "/Fa";
+        }
+    </script>
+</body>
+</html>

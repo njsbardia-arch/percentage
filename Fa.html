@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>درصد گیری آنلاین</title>
+</head>
+<body>
+    <h1>🔸درصد گیری🔸</h1>
+    <p>📌جزئیات آزمون</p>
+    <h4>IRAN FZ CODE®️</h4>
+    <div class="box">
+        <h2>📄کل سوالات</h2>
+        <input type="number" id="total" placeholder="عدد را وارد کنید">
+    </div>
+    <div class="box1">
+        <h2>✅پاسخ صحیح</h2>
+        <input type="number" id="correct" placeholder="عدد را وارد کنید">
+    </div>
+    <div class="box2">
+        <h2>💡نکته</h2>
+        <h3>مجموع تعداد سوالات صحیح و غلط نباید بیشتر از کل سوالات باشد</h3>
+    </div>
+    <div class="box3">
+        <h2>❌پاسخ غلط</h2>
+        <input type="number" id="wrong" placeholder="عدد را وارد کنید">
+    </div>
+    <div class="box-sabt" onclick="calculateScore()">
+        🧮محاسبه درصد
+    </div>
+    <div id="hesab" class="info">
+        <p>📉نتیجه شما</p>
+        <h1 id="result">0%</h1>
+        <p id="details"></p>
+    </div>
+    <div class="qube" onclick="openLanguage()">
+        زبان(English)
+    </div>
+    <script>
+        function showInfo(id) {
+
+            let selected = document.getElementById(id);
+
+            let isOpen = selected.style.display === "block";
+
+            let sections = document.querySelectorAll(".info");
+
+            sections.forEach(section => {
+                section.style.display = "none";
+            });
+
+            if (!isOpen) {
+                selected.style.display = "block";
+            }
+
+        }
+        function calculateScore() {
+
+            let totalInput = document.getElementById("total");
+            let correctInput = document.getElementById("correct");
+            let wrongInput = document.getElementById("wrong");
+
+            let total = Number(totalInput.value);
+            let correct = Number(correctInput.value);
+            let wrong = Number(wrongInput.value);
+
+            console.log(total, correct, wrong);
+
+            if (totalInput.value === "" ||
+                correctInput.value === "" ||
+                wrongInput.value === "") {
+
+                alert("لطفا تمام کادر ها را کامل کنید🔸");
+                return;
+            }
+            if (correct + wrong > total) {
+                alert("🔸مجموع تعداد سوالات صحیح و غلط نباید بیشتر از کل سوالات باشد❌");
+                return;
+            }
+            let score = ((3 * correct) - wrong) / (3 * total) * 100;
+
+            document.getElementById("result").innerText =
+                score.toFixed(2) + "%";
+
+            document.getElementById("hesab").style.display = "block";
+        }
+        function openLanguage() {
+            window.location.href = "/En";
+        }
+    </script>
+</body>
+</html>
